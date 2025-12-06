@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "xaerosminimapsquaremapaddon",
+  "version": "${version}",
+  "name": "Xaero's Minimap SquareMap addon",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "GPL-3.0",
+  "icon": "assets/xaerosminimapsquaremapaddon/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "hu.jgj52.xaerosminimapsquaremapaddon.client.DataGenerator"
+    ],
+    "client": [
+      "hu.jgj52.xaerosminimapsquaremapaddon.client.MainClient"
+    ],
+    "main": [
+      "hu.jgj52.xaerosminimapsquaremapaddon.Main"
+    ]
+  },
+  "mixins": [
+    "xaerosminimapsquaremapaddon.mixins.json",
+    {
+      "config": "xaerosminimapsquaremapaddon.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}",
+    "modmenu": "*",
+    "owo-lib": "*"
+  }
+}

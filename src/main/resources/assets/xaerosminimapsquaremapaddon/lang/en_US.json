@@ -1,0 +1,5 @@
+{
+  "text.config.config.title": "Xaero's Minimap SquareMap addon",
+  "text.config.config.option.serverIP": "The ip of the server you want to use this on",
+  "text.config.config.option.squareMapURL": "The URL of the squaremap thing"
+}
